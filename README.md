@@ -11,6 +11,10 @@
 | [gemini-app-image-paste.sh](tools/gemini-app-image-paste.sh) | 도구 | 제미나이 앱(구독)으로 참고 이미지를 붙여 그림 생성, API 결제 없이 |
 | [claude -p 토큰 다이어트](tips/claude-p-토큰-다이어트.md) | 팁 | 자동화에서 호출당 90만 토큰 → 3천 토큰으로 줄인 설정 |
 
+## 내 일엔 뭘 먼저 맡길까?
+
+30초 무료 진단: [jcurve-ai-check.vercel.app](https://jcurve-ai-check.vercel.app) — 업종과 시간 드는 일만 고르면 먼저 맡길 3가지와 바로 쓰는 지시문이 나옵니다.
+
 ## 설치
 
 ```bash
